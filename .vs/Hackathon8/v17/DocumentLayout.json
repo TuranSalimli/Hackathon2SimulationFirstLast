@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Turan Salimli\\source\\repos\\Hackathon8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{805CE851-7378-472C-97FD-5D553529B8A2}|Infrastructure\\Hackathon.Persistence\\Hackathon.Persistence.csproj|c:\\users\\turan salimli\\source\\repos\\hackathon8\\infrastructure\\hackathon.persistence\\persistenceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805CE851-7378-472C-97FD-5D553529B8A2}|Infrastructure\\Hackathon.Persistence\\Hackathon.Persistence.csproj|solutionrelative:infrastructure\\hackathon.persistence\\persistenceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249BF295-334F-45FF-A8FE-EAB83DDCF451}|Core\\Hackathon.Application\\Hackathon.Application.csproj|c:\\users\\turan salimli\\source\\repos\\hackathon8\\core\\hackathon.application\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249BF295-334F-45FF-A8FE-EAB83DDCF451}|Core\\Hackathon.Application\\Hackathon.Application.csproj|solutionrelative:core\\hackathon.application\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersistenceServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\Turan Salimli\\source\\repos\\Hackathon8\\Infrastructure\\Hackathon.Persistence\\PersistenceServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Hackathon.Persistence\\PersistenceServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\Turan Salimli\\source\\repos\\Hackathon8\\Infrastructure\\Hackathon.Persistence\\PersistenceServiceRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\Hackathon.Persistence\\PersistenceServiceRegistration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T19:38:20.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationServicesRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\Turan Salimli\\source\\repos\\Hackathon8\\Core\\Hackathon.Application\\ApplicationServicesRegistration.cs",
+              "RelativeDocumentMoniker": "Core\\Hackathon.Application\\ApplicationServicesRegistration.cs",
+              "ToolTip": "C:\\Users\\Turan Salimli\\source\\repos\\Hackathon8\\Core\\Hackathon.Application\\ApplicationServicesRegistration.cs",
+              "RelativeToolTip": "Core\\Hackathon.Application\\ApplicationServicesRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T13:53:48.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

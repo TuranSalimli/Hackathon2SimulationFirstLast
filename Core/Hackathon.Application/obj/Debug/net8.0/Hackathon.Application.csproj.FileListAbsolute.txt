@@ -1,0 +1,15 @@
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\bin\Debug\net8.0\Hackathon.Application.deps.json
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\bin\Debug\net8.0\Hackathon.Application.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\bin\Debug\net8.0\Hackathon.Application.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.AssemblyInfoInputs.cache
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.AssemblyInfo.cs
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.csproj.CoreCompileInputs.cache
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\refint\Hackathon.Application.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\ref\Hackathon.Application.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\bin\Debug\net8.0\Hackathon.Domain.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\bin\Debug\net8.0\Hackathon.Domain.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackathon.Application.csproj.AssemblyReference.cache
+C:\Users\Turan Salimli\source\repos\Hackathon8\Core\Hackathon.Application\obj\Debug\net8.0\Hackatho.3DC113FD.Up2Date

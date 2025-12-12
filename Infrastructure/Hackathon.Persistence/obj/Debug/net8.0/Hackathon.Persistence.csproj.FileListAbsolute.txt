@@ -1,0 +1,17 @@
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Persistence.deps.json
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Persistence.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Persistence.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Application.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Domain.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Application.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\bin\Debug\net8.0\Hackathon.Domain.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.csproj.AssemblyReference.cache
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.AssemblyInfoInputs.cache
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.AssemblyInfo.cs
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackatho.365072F2.Up2Date
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\refint\Hackathon.Persistence.dll
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\Hackathon.Persistence.pdb
+C:\Users\Turan Salimli\source\repos\Hackathon8\Infrastructure\Hackathon.Persistence\obj\Debug\net8.0\ref\Hackathon.Persistence.dll
